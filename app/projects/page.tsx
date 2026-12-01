@@ -30,7 +30,7 @@ const projects: Project[] = [
     name: "Plexus",
     url: "https://plexus.jainshrey.com/",
     description:
-      "Turns rough, hand-drawn sketches into clean, structured diagrams.",
+      "Lets you play music with your hands: a webcam tracks them, one plays melody, the other holds chords.",
   },
   {
     name: "Deck",
@@ -48,7 +48,7 @@ export default function Projects() {
           <p className="page-eyebrow">Selected work</p>
           <h1 className="page-title">Projects</h1>
           <p className="page-lede">
-            Tools I’ve built to evaluate AI, clarify ideas, and make development easier.
+            Tools I’ve built to evaluate AI, play music, and make development easier.
           </p>
         </header>
 
