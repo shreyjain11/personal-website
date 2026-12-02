@@ -22,6 +22,16 @@ export default function Thoughts() {
 
         <ul className={`content-haze entry-list ${styles.indexHaze}`} aria-label="Posts">
           <li className="lg-rise" style={{ animationDelay: "0.12s" }}>
+            <Link href="/thoughts/the-seriousness-of-now" className="group entry-link entry-link--work">
+              <div className="min-w-0">
+                <h2 className="entry-title">
+                  <span className="entry-name">The Seriousness of Now</span>
+                </h2>
+                <p className="entry-description">On AI, the pace of change, and what we value in each other.</p>
+              </div>
+            </Link>
+          </li>
+          <li className="lg-rise" style={{ animationDelay: "0.12s" }}>
             <Link
               href="/thoughts/figuring-things-out"
               className="group entry-link entry-link--work"
@@ -34,9 +44,6 @@ export default function Thoughts() {
                   A reminder to question answers and test ideas myself.
                 </p>
               </div>
-              <time className="entry-date" dateTime="2026-11">
-                November 2026
-              </time>
             </Link>
           </li>
         </ul>

@@ -28,7 +28,6 @@ export default function FiguringThingsOut() {
             Thoughts
           </Link>
           <h1 id="post-title" className={styles.title}>Figuring things out</h1>
-          <time dateTime="2026-11" className={styles.date}>November 2026</time>
         </header>
         <div className={styles.body}>
           <p>
