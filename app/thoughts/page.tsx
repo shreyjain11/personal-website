@@ -38,7 +38,7 @@ export default function Thoughts() {
             >
               <div className="min-w-0">
                 <h2 className="entry-title">
-                  <span className="entry-name">Figuring things out</span>
+                  <span className="entry-name">Figuring Things Out</span>
                 </h2>
                 <p className="entry-description">
                   A reminder to question answers and test ideas myself.

@@ -4,7 +4,7 @@ import Link from "next/link";
 import styles from "../thoughts.module.css";
 
 export const metadata: Metadata = {
-  title: "Figuring things out — Shrey Jain",
+  title: "Figuring Things Out — Shrey Jain",
   description: "On learning from Feynman, testing ideas, and thinking critically while working with AI.",
   alternates: {
     canonical: "https://jainshrey.com/thoughts/figuring-things-out",
@@ -27,7 +27,7 @@ export default function FiguringThingsOut() {
           <Link href="/thoughts" className={styles.back}>
             Thoughts
           </Link>
-          <h1 id="post-title" className={styles.title}>Figuring things out</h1>
+          <h1 id="post-title" className={styles.title}>Figuring Things Out</h1>
         </header>
         <div className={styles.body}>
           <p>
