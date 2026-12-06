@@ -38,12 +38,6 @@ const projects: Project[] = [
     description:
       "Turns a few seconds of video into a moving 3D object you can orbit, freeze and scrub, right in your browser.",
   },
-  {
-    name: "Chronoscene",
-    url: "https://chronoscene.vercel.app/",
-    description:
-      "Open a moving 3D point cloud in your browser, orbit the scene, and scrub through it frame by frame.",
-  },
 ];
 
 export default function Projects() {
