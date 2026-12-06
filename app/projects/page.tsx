@@ -14,17 +14,17 @@ interface Project {
 
 const projects: Project[] = [
   {
+    name: "Orbitype",
+    url: "https://orbitype.jainshrey.com/",
+    description:
+      "Turns a few seconds of video into a moving 3D object you can orbit, freeze and scrub, right in your browser.",
+  },
+  {
     name: "AutoSPECTRA",
     url: "https://spectra.yashaektefaie.com/",
     description:
       "Has your coding agent audit where a scientific foundation model actually generalizes.",
     paper: "https://www.biorxiv.org/content/10.64898/2026.11.03.763979v1",
-  },
-  {
-    name: "Veritas",
-    url: "https://veritas.jainshrey.com/",
-    description:
-      "Tells you whether your favorite models are genuinely capable or just larping their benchmark scores.",
   },
   {
     name: "Plexus",
@@ -33,10 +33,10 @@ const projects: Project[] = [
       "Lets you play music with your hands: a webcam tracks them, one plays melody, the other holds chords.",
   },
   {
-    name: "Orbitype",
-    url: "https://orbitype.jainshrey.com/",
+    name: "Veritas",
+    url: "https://veritas.jainshrey.com/",
     description:
-      "Turns a few seconds of video into a moving 3D object you can orbit, freeze and scrub, right in your browser.",
+      "Tells you whether your favorite models are genuinely capable or just larping their benchmark scores.",
   },
 ];
 
