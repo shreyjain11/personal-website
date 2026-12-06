@@ -14,17 +14,17 @@ interface Project {
 
 const projects: Project[] = [
   {
-    name: "Orbitype",
-    url: "https://orbitype.jainshrey.com/",
-    description:
-      "Turns a few seconds of video into a moving 3D object you can orbit, freeze and scrub, right in your browser.",
-  },
-  {
     name: "AutoSPECTRA",
     url: "https://spectra.yashaektefaie.com/",
     description:
       "Has your coding agent audit where a scientific foundation model actually generalizes.",
     paper: "https://www.biorxiv.org/content/10.64898/2026.11.03.763979v1",
+  },
+  {
+    name: "Orbitype",
+    url: "https://orbitype.jainshrey.com/",
+    description:
+      "Turns a few seconds of video into a moving 3D object you can orbit, freeze and scrub, right in your browser.",
   },
   {
     name: "Plexus",
