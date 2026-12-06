@@ -33,10 +33,10 @@ const projects: Project[] = [
       "Lets you play music with your hands: a webcam tracks them, one plays melody, the other holds chords.",
   },
   {
-    name: "Deck",
-    url: "https://github.com/shreyjain11/deck",
+    name: "Chronoscene",
+    url: "https://chronoscene.vercel.app/",
     description:
-      "Manage Claude Code sessions from your phone, with live updates, a terminal, and approval notifications.",
+      "Open a moving 3D point cloud in your browser, orbit the scene, and scrub through it frame by frame.",
   },
 ];
 
@@ -48,7 +48,7 @@ export default function Projects() {
           <p className="page-eyebrow">Selected work</p>
           <h1 className="page-title">Projects</h1>
           <p className="page-lede">
-            Tools I’ve built to evaluate AI, play music, and make development easier.
+            Tools I’ve built to evaluate AI, play music, and explore 3D motion.
           </p>
         </header>
 
